@@ -1,6 +1,5 @@
 🩸 HEMOBAIRRO
 Tecnologia que aproxima doadores e facilita a doação de sangue
-
 📌 1. Definição
 
 O HEMOBAIRRO é um projeto acadêmico de desenvolvimento de sistemas que busca facilitar o acesso à doação de sangue, aproximando os doadores das oportunidades de coleta.
